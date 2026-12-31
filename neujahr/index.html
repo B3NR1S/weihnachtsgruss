@@ -228,7 +228,7 @@
       explode(rect.left + rect.width / 2, rect.top);
       wishEl.textContent = w.text;
       if (!b.classList.contains("lit")) {
-        b.classList.add("lit"); lit++; b.querySelector(".tap").textContent = "✓ leuchtet";
+        b.classList.add("lit"); lit++; b.querySelector(".tap").textContent = "";
         if (lit === wishes.length) {
           finaleEl.classList.add("show");
           salvo(7);
